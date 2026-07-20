@@ -8,20 +8,16 @@ The goal of this repository is to strengthen SQL concepts by solving real interv
 
 Topics covered include:
 
-- SQL Joins
-- Aggregate Functions
-- GROUP BY & HAVING
-- Common Table Expressions (CTEs)
-- Window Functions
-- Ranking Functions
-- Date Functions
-- CASE Statements
-- Subqueries
-- Conditional Aggregation
-- Running Totals
-- Moving Averages
-- Gaps & Islands
-- Business Case Study Problems
+CTEs
+Window Functions
+ROW_NUMBER()
+LAG()
+SUM() OVER()
+CASE WHEN
+GROUP BY
+HAVING
+DATEPART()
+DATEDIFF()
 
 **🛠 Technologies Used**
 
